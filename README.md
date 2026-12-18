@@ -1,6 +1,6 @@
 # GNB Labs — skills gratis para Claude Code
 
-Siete plugins de Claude Code en español de México, licencia MIT. Se instalan en dos comandos
+Ocho plugins de Claude Code en español de México, licencia MIT. Se instalan en dos comandos
 y funcionan tal cual: el bloque `[CUSTOMIZE]` está para cambiarles la marca, no para que
 arranquen.
 
@@ -11,7 +11,7 @@ claude plugin marketplace add gneuman/gnb-plugins
 claude plugin install gnb-explicame@gnb-labs
 ```
 
-## Los siete
+## Los ocho
 
 | Plugin | Comando | Qué hace |
 | -- | -- | -- |
@@ -22,6 +22,7 @@ claude plugin install gnb-explicame@gnb-labs
 | `gnb-call-to-content` | `/call-to-content` | Una grabación se vuelve diez días de contenido |
 | `gnb-call-to-voc` | `/call-to-voc` | Saca el lenguaje literal del cliente de un discovery |
 | `gnb-podcast-guesting` | `/pg-setup` | Seis skills para conseguir apariciones en podcasts |
+| `gnb-ceo-agentico` | `/auditoria-de-tiempo` | El sistema operativo del CEO agéntico: 7 skills y el ebook para tu IA |
 
 Cada uno tiene su ficha con el método completo en
 [gabrielneuman.com/sistemas/skills/](https://gabrielneuman.com/sistemas/skills/explicame/).
