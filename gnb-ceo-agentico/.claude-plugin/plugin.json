@@ -1,0 +1,22 @@
+{
+  "name": "gnb-ceo-agentico",
+  "version": "0.1.0",
+  "description": "El sistema operativo del CEO agéntico en tu Claude: auditoría de tiempo, la grabadora, el bot de la restricción, análisis de brechas, prompt maestro, formato ROCF y prompts por área. Con el ebook completo para que tu IA lo lea. En español de México.",
+  "author": {
+    "name": "GNB Labs / Gabriel Neuman",
+    "url": "https://gabrielneuman.com",
+    "email": "soy@gabrielneuman.com"
+  },
+  "homepage": "https://gabrielneuman.com/sistema-operativo-ceo-agentico/",
+  "repository": "https://github.com/gneuman/gnb-plugins",
+  "license": "MIT",
+  "keywords": [
+    "ceo-agentico",
+    "productividad",
+    "dueños",
+    "agentes",
+    "prompts",
+    "spanish-mx",
+    "es-MX"
+  ]
+}

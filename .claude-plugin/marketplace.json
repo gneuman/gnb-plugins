@@ -7,7 +7,7 @@
     "email": "soy@gabrielneuman.com"
   },
   "metadata": {
-    "description": "Los siete skills gratis de GNB Labs para Claude Code, en español de México y licencia MIT: explicame, design-system, idea-to-prd, prd-to-issues, call-to-content, call-to-voc y podcast-guesting.",
+    "description": "Los ocho plugins gratis de GNB Labs para Claude Code, en español de México y licencia MIT: explicame, design-system, idea-to-prd, prd-to-issues, call-to-content, call-to-voc, podcast-guesting y ceo-agentico.",
     "version": "1.0.0"
   },
   "plugins": [
@@ -59,6 +59,13 @@
       "description": "Explicador visual de una pieza. Clasifica la duda y entrega la forma más chica que la resuelve: call tree para orden, diff para cambio, árbol para forma, tabla para decisión, Mermaid para flujo, pseudocódigo para lógica. Una pieza por respuesta, HTML solo como último recurso. En español de México.",
       "source": "./gnb-explicame",
       "homepage": "https://gabrielneuman.com/sistemas/skills/explicame/"
+    },
+    {
+      "name": "gnb-ceo-agentico",
+      "category": "productivity",
+      "description": "El sistema operativo del CEO agéntico en tu Claude: auditoría de tiempo, grabadora, bot de la restricción, análisis de brechas, prompt maestro, ROCF y prompts por área, con el ebook completo para que tu IA lo lea.",
+      "source": "./gnb-ceo-agentico",
+      "homepage": "https://gabrielneuman.com/sistema-operativo-ceo-agentico/"
     }
   ]
 }
